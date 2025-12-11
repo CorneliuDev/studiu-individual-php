@@ -24,13 +24,6 @@
                             <label for="name" class="form-label">Nume Mecanic</label>
                             <input type="text" class="form-control" id="name" name="name" required>
                         </div>
-
-                        <div class="mb-3">
-                            <label for="car_name" class="form-label">Nume Mașină</label>
-                            <input type="text" class="form-control" id="car_name" name="car_name">
-                            <small class="text-muted">Poți lăsa gol dacă nu vrei să adaugi mașină acum.</small>
-                        </div>
-
                         <div class="d-flex justify-content-between">
                             <a href="/mechanics" class="btn btn-secondary">
                                 <i class="bi bi-arrow-left"></i> Înapoi

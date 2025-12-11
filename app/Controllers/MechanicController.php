@@ -5,7 +5,7 @@ use Psr\Http\Message\ResponseInterface as Response;
 use Psr\Http\Message\ServerRequestInterface as Request;
 use App\Controllers\Controller;
 use App\Models\Mechanic;
-use App\Models\Car;
+
 
 class MechanicController extends Controller{
     public function index(Request $request, Response $response){
@@ -15,9 +15,8 @@ class MechanicController extends Controller{
     }
 
     public function create(Request $request, Response $response) {
-    $cars = Car::all(); // trimitem toate mașinile
     $response->getBody()->write(
-        $this->view('mechanics/create.view.php', ['cars' => $cars])
+        $this->view('mechanics/create.view.php')
     );
     return $response;
 }
